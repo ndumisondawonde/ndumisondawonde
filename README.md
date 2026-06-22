@@ -23,7 +23,7 @@ Active Directory is my love language. Yes, I CAN fix your printer. 😎
 - 📋 **ITSM Tools** - Where tickets go to be resolved (or ignored, depends on the day)
 
 ## 📫 Find Me
-- 💼 https://www.linkedin.com/in/ndumiso-ndawonde-2344263ab
+- 💼 https://www.linkedin.com/in/ndumisondawonde
 - 📧 ndu.workmail@gmail.com
 - 📍 Durban, South Africa
 
