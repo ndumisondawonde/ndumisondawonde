@@ -12,7 +12,6 @@ Active Directory is my love language. Yes, I CAN fix your printer. 😎
 ## 🏆 Work Highlights
 - **Technical Manager** @Gexel Telecom (Present) - Herding cats since 2025
 - **TPIA Technician** @Gexel Telecom - Fixed stuff, learned things
-- **Software Developer Intern** @Hub Parking Tech - Made computers do things (intentionally)
 - **IT Service Desk Analyst** @Norton Rose Fulbright - Global enterprise support
 - **Top Performer in Technical Support Excellence** (2025) - Still don't know how 😅
 
